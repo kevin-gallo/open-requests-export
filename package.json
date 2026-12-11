@@ -1,0 +1,14 @@
+{
+  "name": "open-requests-export",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exports open service requests from a paginated mock API to open_requests.csv.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node export-open-requests.js",
+    "test": "node --test"
+  }
+}
